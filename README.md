@@ -23,9 +23,6 @@
 
 - 💬 Ask me about **DevExpress, ASP.NET Core, Blazor, C#, MySQL**.
 
-- 📫 Feel free to contact me **ivanmartinezzs29@gmail.com**.
-
-- 🏠 Feel free to send me a **👋** on Discord – [martinezzs29#9411] my username!.
 <!--Final del intro-->
 
 <br>
